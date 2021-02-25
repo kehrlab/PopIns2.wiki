@@ -34,7 +34,7 @@ output: {PATH_TO_YOUR_PROJECT}/insertions_all.vcf.gz
 shell: vcf-merge {input} | bgzip -c > {output}
 ```
 
-The records (insertions) of the final `insertions_all.vcf.gz` file contain the genotypes for each of the samples. After successful steps 1 and 2 you can safely delete the original `{PATH_TO_YOUR_PROJECT}/{SAMPLE}/insertions.vcf`.
+The records (insertions) of the final `insertions_all.vcf.gz` file contain the genotypes for each of the samples. After successful steps 1 and 2 you can safely delete the original `{PATH_TO_YOUR_PROJECT}/{SAMPLE}/insertions.vcf` to safe some disc space.
 
 ---
 [Back to main](https://github.com/kehrlab/PopIns2/wiki)
