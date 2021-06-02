@@ -1,8 +1,8 @@
 ## Troubleshooting / FAQ
 
-- **Q1:** Where do I install _SeqAn_ and _Bifrost_ for PopIns2? **A1:** Generally speaking, the C++ libraries SeqAn and Bifrost have to be found by your compiler, i.e. they should usually be located in your system's `local/include` and `local/lib` folders. There are different ways to achieve this. The respective websites and github pages (see [Requirements](https://github.com/kehrlab/PopIns2/blob/master/README.md#requirements)) provide more details.
+- **Q1:** Where do I install _SeqAn_ for PopIns2? **A1:** Generally speaking, the C++ library Bifrost has to be found by your compiler, i.e. it should usually be located in your system's `local/include` and `local/lib` folders. There are different ways to achieve this. The respective github page (see [Requirements](https://github.com/kehrlab/PopIns2/blob/master/README.md#requirements)) provide more details.
 
-- **Q2:** Why does the compiler not find _SeqAn_ and _Bifrost_ even though I downloaded and built them successfully? **A2:** This answer adds up to A1: the headers and libraries are likely not present in a location that is known to your system. One solution is to attach the header and library folders to the correct environment variables. Assuming headers at `/usr/local/include/` and libraries at `/usr/local/lib/` the following shell commands set the correct environment variables for the current session:
+- **Q2:** Why does the compiler not find _Bifrost_ even though I downloaded and built them successfully? **A2:** This answer adds up to A1: the headers and libraries are likely not present in a location that is known to your system. One solution is to attach the header and library folders to the correct environment variables. Assuming headers at `/usr/local/include/` and libraries at `/usr/local/lib/` the following shell commands set the correct environment variables for the current session:
 
 ```
 export C_INCLUDE_PATH=$C_INCLUDE_PATH:/usr/local/include/
